@@ -1,0 +1,9 @@
+{
+  "name": "modfedtest",
+  "private": true,
+  "packageManager": "pnpm@9.12.3",
+  "scripts": {
+    "dev:mobile": "pnpm --filter mobile web:federation",
+    "dev:web": "pnpm --filter web-host dev"
+  }
+}
